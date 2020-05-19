@@ -1,8 +1,4 @@
-# How to report an Issue or Bug
-
-***
-
-## Open an Issue in the one-deployment repository.
+# Open an Issue in the one-deployment repository.
 
 ## Issue Checklist 
 1. Confirm you have updated project dependencies. 
