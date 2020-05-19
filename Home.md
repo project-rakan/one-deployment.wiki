@@ -17,7 +17,14 @@ Rakan is composed of two parts: a backend server Django API server and a fronten
 
 ## Frontend Installation Instructions
 
-// todo
+Frontend requires Node >= 10
+
+```sh
+git clone https://github.com/project-rakan/rakan.git
+cd xayah
+npm install # builds/installs dependencies
+```
+Please report any installation issues [here](https://github.com/project-rakan/xayah/issues).
 
 ## Backend Installation Instructions
 
