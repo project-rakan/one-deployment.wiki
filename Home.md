@@ -53,3 +53,7 @@ All issues should be reported using the [github issue tracker](https://github.co
 - Behavior you expected
 - Behavior observed
 - Any logs/screenshots available to better explain your problem
+
+# Further Documentation
+
+Please see the respective [backend](https://github.com/project-rakan/rakan/wiki) and [frontend](https://github.com/project-rakan/xayah/wiki) wikis for developer documentation.
