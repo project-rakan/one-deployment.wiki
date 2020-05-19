@@ -47,4 +47,9 @@ This will launch a development server available at http://localhost:8000.
 
 # Reporting Issues
 
-All issues should be reported using the [github issue tracker](https://github.com/project-rakan/one-deployment/issues).
+All issues should be reported using the [github issue tracker](https://github.com/project-rakan/one-deployment/issues). Please include the following information:
+
+- Step by step instructions on how to reproduce the bug
+- Behavior you expected
+- Behavior observed
+- Any logs/screenshots available to better explain your problem
