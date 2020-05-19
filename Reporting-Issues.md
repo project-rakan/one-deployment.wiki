@@ -23,5 +23,5 @@
 
 4. Tag your issue appropriately.
 
-5. Give your issue 
+5. Give your issue a succinct title and submit
 
