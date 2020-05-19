@@ -17,6 +17,8 @@ Rakan is composed of two parts: a backend server Django API server and a fronten
 
 ## Frontend Installation Instructions
 
+Eventually the frontend will be hosted somewhere, and you will not need to install or run it locally. Currently the frontend is still under developement so in addition to running the app locally you will need to provide the google maps API key manually.
+
 Frontend requires Node >= 10
 
 ```sh
@@ -24,6 +26,12 @@ git clone https://github.com/project-rakan/xayah.git
 cd xayah
 npm install # builds/installs dependencies
 ```
+
+create a file named `.env` in the xayah directory that contains the single line:
+```
+REACT_APP_GOOGLE_API_KEY=*YOUR_API_KEY_HERE*
+``` 
+
 Please report any installation issues [here](https://github.com/project-rakan/xayah/issues).
 
 ## Backend Installation Instructions
@@ -41,7 +49,13 @@ Please report any installation issues [here](https://github.com/project-rakan/ra
 
 ## Frontend Running Instructions
 
-// todo
+The following commands will install and run the frontend (note backend and frontend both need to be running at the same time). Since we're still in development iterations, the following will launch a development server.
+
+```sh
+npm start
+```
+This will launch a development server available at http://localhost:3000.
+
 
 ## Backend Running Instructions
 
