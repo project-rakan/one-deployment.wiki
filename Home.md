@@ -20,7 +20,7 @@ Rakan is composed of two parts: a backend server Django API server and a fronten
 Frontend requires Node >= 10
 
 ```sh
-git clone https://github.com/project-rakan/rakan.git
+git clone https://github.com/project-rakan/xayah.git
 cd xayah
 npm install # builds/installs dependencies
 ```
