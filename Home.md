@@ -61,10 +61,12 @@ This will launch a development server available at http://localhost:3000.
 
 ## Backend Running Instructions
 
+**Please note, these commands currently do not work. Our Beta release code has been scrapped and we're redoing this.**
+
 The following commands will install and run the backend (note backend and frontend both need to be running at the same time). Since we're still in development iterations, the following will launch a development server.
 
 ```sh
-docker run --rm -it -p "8000:8000" rakan bash -c 'cd /home/project/bladecaller/ && python3.7 manage.py runserver 0.0.0.0:8000'
+docker run --rm -it -p "8000:8000" rakan
 ```
 This will launch a development server available at http://localhost:8000.
 
