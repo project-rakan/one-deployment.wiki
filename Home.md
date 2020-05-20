@@ -66,7 +66,7 @@ This will launch a development server available at http://localhost:3000.
 The following commands will install and run the backend (note backend and frontend both need to be running at the same time). Since we're still in development iterations, the following will launch a development server.
 
 ```sh
-docker run --rm -it -p "8000:8000" rakan
+docker run --rm -it -p "8000:80" rakan
 ```
 This will launch a development server available at http://localhost:8000.
 
