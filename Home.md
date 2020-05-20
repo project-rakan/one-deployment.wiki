@@ -36,6 +36,8 @@ Please report any installation issues [here](https://github.com/project-rakan/xa
 
 ## Backend Installation Instructions
 
+**Please note the backend is going through a major restructure, and the backend is a WIP.**
+
 The backend is most easily installed using `docker`.
 
 ```sh
